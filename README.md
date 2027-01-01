@@ -7,8 +7,9 @@
 
 ## ما يحتويه المستودع فعلًا
 
-- `README.md` / `README.ar.md`: دراسة الحالة الكاملة بالعربية والإنجليزية (ملخص تنفيذي، تقنيات، منهجية، معمارية، أنظمة، تحزيم، إصدارات، اختبارات، أمان، نطاق، ملكية).
-- `docs/` و`docs/ar/`: وثائق معمارية وميزات وقرارات هندسية وملكية/ترخيص.
+- `README.ar.md`: دراسة الحالة الكاملة بالعربية (ملخص تنفيذي، تقنيات، منهجية، معمارية، أنظمة، تحزيم، إصدارات، اختبارات، أمان، نطاق، ملكية).
+- `README.md` (هذا الملف): ملخص وفهرس للتوثيق، وليس ترجمة كاملة لدراسة الحالة العربية.
+- `docs/` و`docs/ar/`: وثائق معمارية وميزات وقرارات هندسية وملكية/ترخيص بالإنجليزية والعربية.
 - `LICENSE`: إشعار حقوق محفوظة صريح بأن القالب نفسه غير مشمول.
 - **لا يوجد في المستودع:** أي ملف PHP/JS/CSS للقالب، ولا `style.css` قالب، ولا حزمة ZIP قابلة للتثبيت.
 
@@ -18,7 +19,18 @@
 
 ## قراءة التوثيق
 
-ابدأ من [`README.ar.md`](README.ar.md) للعربية أو أقسام `docs/`، ومنها المعمارية والميزات والقرارات الهندسية.
+ابدأ من [`README.ar.md`](README.ar.md) لدراسة الحالة العربية الكاملة، أو من فهرس الوثائق التالي:
+
+| الموضوع | English | العربية |
+|---|---|---|
+| المعمارية | [Architecture](docs/architecture.md) | [المعمارية](docs/ar/architecture.md) |
+| الميزات والأنظمة | [Features](docs/features.md) | [الميزات](docs/ar/features.md) |
+| القرارات الهندسية | [Engineering decisions](docs/engineering-decisions.md) | [القرارات الهندسية](docs/ar/engineering-decisions.md) |
+| نطاق المشروع | [Project scope](docs/project-scope.md) | [نطاق المشروع](docs/ar/project-scope.md) |
+| الإصدارات والتحزيم | [Releases and packaging](docs/releases-and-packaging.md) | [الإصدارات والتحزيم](docs/ar/releases-and-packaging.md) |
+| الأمان والخصوصية | [Security and privacy](docs/security-and-privacy.md) | [الأمان والخصوصية](docs/ar/security-and-privacy.md) |
+| الاختبار وضمان الجودة | [Testing and QA](docs/testing-and-qa.md) | [الاختبار وضمان الجودة](docs/ar/testing-and-qa.md) |
+| الملكية والترخيص | [Ownership and license](docs/ownership-and-license.md) | [الملكية والترخيص](docs/ar/ownership-and-license.md) |
 
 ## الترخيص
 
